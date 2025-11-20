@@ -1,0 +1,11 @@
+name,rating,price,instock,review,launch
+Product Name: Hats,Rating: ★★★★☆,Price: $25.99,In Stock: Yes,"Review: ""  Great quality hat!   Highly recommend.  """,Launch Date: 2024-02-15
+Product Name: Books,Rating: ★★★★★,Price: ,In Stock: No,"Review: ""Excellent content.  \n   Informative and engaging. """,Launch Date: 15 February 2024
+Product Name: Shoes,Rating: ★★★☆☆,Price: $50.00,In Stock: Yes,"Review: ""Comfortable and stylish.   \nBut slightly overpriced. """,Launch Date: 
+Product Name: Hats,Rating: ★★★★☆,"Price: ""$25.99""",In Stock: Yes,"Review: ""Loved the design!  """,Launch Date: 2024-06-10
+Product Name: Product-1,Rating: ★★★☆☆,Price: ,In Stock: No,"Review: ""   Decent product, but not exceptional. """,Launch Date: 2024-09-01
+Product Name: Product-1,Rating: ★★★★☆,Price: $19.99,In Stock: Yes,"Review: ""Reliable and affordable!   """,Launch Date: 1 September 2024
+Product Name: Bags,Rating: ★★★★★,Price: 49.99,In Stock: Yes,"Review: ""Perfect for travel. \n Spacious and durable.  """,Launch Date: 2024-12-20
+Product Name: Jackets,Rating: ★★★☆☆,Price: ,In Stock: No,"Review: ""Stylish but not warm enough for winter. """,Launch Date: 3000-01-01
+Product Name: Super Expensive Item,Rating: ★★★★★,Price: $1000000,In Stock: Yes,"Review: ""This is a top-tier product! Worth every penny."" ",Launch Date: 1800-01-01
+Product Name: Affordable Product,Rating: -1,Price: 0.01,In Stock: Yes,"Review: ""Terrible quality. Wouldn't recommend."" ",Launch Date: 2024-07-01

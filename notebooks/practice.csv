@@ -1,0 +1,11 @@
+name,rating,price,instock,review,launch
+Hats,★★★★☆,$25.99,Yes,Great quality hat! Highly recommend.,2024-02-15
+Books,★★★★★,$0.00,No,Excellent content. Informative and engaging.,15 February 2024
+Shoes,★★★☆☆,$50.00,Yes,Comfortable and stylish. But slightly overpriced.,
+Hats,★★★★☆,$25.99,Yes,Loved the design!,2024-06-10
+Product-1,★★★☆☆,$0.00,No,"Decent product, but not exceptional.",2024-09-01
+Product-1,★★★★☆,$19.99,Yes,Reliable and affordable!,1 September 2024
+Bags,★★★★★,$49.99,Yes,Perfect for travel.Spacious and durable.,2024-12-20
+Jackets,★★★☆☆,$0.00,No,Stylish but not warm enough for winter.,3000-01-01
+Super Expensive Item,★★★★★,$1000000,Yes,This is a top-tier product! Worth every penny.,1800-01-01
+Affordable Product,-1,$0.01,Yes,Terrible quality. Wouldn't recommend.,2024-07-01
